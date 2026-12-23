@@ -24,6 +24,7 @@
   <remove-project name="platform/external/libpng" />
   <remove-project name="platform/external/libppd" />
   <remove-project name="platform/external/mksh" />
+  <remove-project name="platform/external/rust/crates/openssl" />
   <remove-project name="platform/external/tinycompress" />
   <remove-project name="platform/external/wpa_supplicant_8" />
   <remove-project name="platform/external/zstd" />
