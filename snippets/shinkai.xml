@@ -53,7 +53,7 @@
   <project path="packages/apps/Updater" name="ShinkaiProject/shinkai_packages_apps_Updater" remote="shinkai" />
   <project path="packages/modules/adb" name="PixelOS-AOSP/android_packages_modules_adb" groups="pdk" remote="github" />
   <project path="packages/modules/Bluetooth" name="ShinkaiProject/shinkai_packages_modules_Bluetooth" groups="pdk" remote="shinkai" />
-  <project path="packages/modules/Connectivity" name="PixelOS-AOSP/android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/modules/Connectivity" name="ShinkaiProject/shinkai_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="shinkai" />
   <project path="packages/modules/Permission" name="PixelOS-AOSP/android_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/modules/Wifi" name="PixelOS-AOSP/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
   <project path="packages/providers/MediaProvider" name="PixelOS-AOSP/android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
